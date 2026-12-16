@@ -12,17 +12,24 @@ I'm an MCA graduate passionate about building responsive websites, exploring new
 - 🎓 MCA Graduate
 - 💻 Interested in Frontend Development
 - 🤖 Exploring AI Automation & AI Agents
-- 🌱 Currently improving my JavaScript skills
 - 🚀 Always excited to learn new technologies
 
 🛠️ Tech Stack
 
-"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-"n8n" (https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+## 💻 Tech Stack & Tools
+
+✨ **Frontend Development**
+- HTML5
+- CSS3
+- JavaScript
+
+⚙️ **Automation**
+- n8n
+
+🛠️ **Tools & Platforms**
+- Git
+- GitHub
+- VS Code
 
 🚀 My Projects
 
@@ -32,12 +39,14 @@ Project| Description
 🤖 WhatsApp AI Chatbot| An AI-powered WhatsApp chatbot using n8n.
 💼 Portfolio Website| A personal portfolio showcasing my skills and projects.
 
-📊 GitHub Statistics
 
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight)
+ 📊 GitHub Statistics
 
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight)
+<img src="https://github-readme-stats.vercel.app/api?username=yasmine-parveen&show_icons=true&theme=tokyonight" />
 
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasmine-parveen&layout=compact&theme=tokyonight" />
+
+ 
 🤝 Connect With Me
 
 - 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/yasmine-parveen-8652682a5)
