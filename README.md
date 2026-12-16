@@ -16,28 +16,24 @@ I'm an MCA graduate passionate about building responsive websites, exploring new
 
 🛠️ Tech Stack
 
-## 💻 Tech Stack & Tools
+💻 Tech Stack & Tools
 
-✨ **Frontend Development**
-- HTML5
-- CSS3
-- JavaScript
-
-⚙️ **Automation**
-- n8n
-
-🛠️ **Tools & Platforms**
-- Git
-- GitHub
-- VS Code
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode,n8n" />
+</p>
 
 🚀 My Projects
 
 Project| Description
+
 🌦️ Weather Website| Displays real-time weather information.
+
 🧮 Calculator| A simple calculator built using HTML, CSS & JavaScript.
+
 🤖 WhatsApp AI Chatbot| An AI-powered WhatsApp chatbot using n8n.
+
 💼 Portfolio Website| A personal portfolio showcasing my skills and projects.
+
 
 
  📊 GitHub Statistics
